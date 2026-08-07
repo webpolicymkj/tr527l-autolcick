@@ -19,8 +19,8 @@ function Header() {
           <div className="container header-container">
             <div className="header-left">
               <div className="logo-wrapper">
-                <img src={logoImg} alt="Auto Click: Tap Assistant" className="logo-img" />
-                <span className="studio-name">Auto Click: Tap Assistant</span>
+                <img src={logoImg} alt="Auto Clicker: Smart Tap" className="logo-img" />
+                <span className="studio-name">Auto Clicker: Smart Tap</span>
               </div>
             </div>
 
@@ -41,12 +41,12 @@ function HomePage() {
       <section id="about" className="section about">
         <div className="container about-row">
           <div className="about-text-container">
-            <h2 className="highlight-title">Auto Click: Tap Assistant</h2>
-            <p className="about-text">Auto Click: Tap Assistant is a simple, reliable, and easy-to-use automatic tapping tool. It repeats taps and swipes for you — set a single point, build a multi-point sequence, adjust the interval and repeat count, then start or stop from a floating control that stays on top of any app. Everything runs on your own device with no account required, so repetitive tapping in games, forms, and daily tasks is handled for you while you stay in control.
+            <h2 className="highlight-title">Auto Clicker: Smart Tap</h2>
+            <p className="about-text">Auto Clicker: Smart Tap is a simple, reliable, and easy-to-use automatic tapping tool. It repeats taps and swipes for you — set a single point, build a multi-point sequence, adjust the interval and repeat count, then start or stop from a floating control that stays on top of any app. Everything runs on your own device with no account required, so repetitive tapping in games, forms, and daily tasks is handled for you while you stay in control.
             </p>
           </div>
           <div className="about-img-container">
-            <img src={bannerApp} alt="Auto Click: Tap Assistant" className="about-img" />
+            <img src={bannerApp} alt="Auto Clicker: Smart Tap" className="about-img" />
           </div>
         </div>
       </section>
@@ -66,7 +66,7 @@ function App() {
         </Routes>
         <footer className="footer">
           <div className="container text-center">
-            <p>&copy; {new Date().getFullYear()} Auto Click: Tap Assistant. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Auto Clicker: Smart Tap. All rights reserved.</p>
           </div>
         </footer>
       </div>
